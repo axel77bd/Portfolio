@@ -1,5 +1,62 @@
 @import "tailwindcss";
+@import "@fontsource-variable/outfit";
 @plugin "daisyui" {
-  themes: 
-structure filaire;
+  themes: light --default;
+}
+
+/* Mode sombre désactivé pour l'instant : les classes dark: ne s'activent qu'avec data-theme="dark" */
+/* Couleurs du site : changer ici suffit pour tout le portfolio */
+@theme {
+  --color-brand: #005453;       /* vert canard : boutons, titres, liens */
+  --color-brand-dark: #003b3a;  /* survol des boutons */
+  --color-brand-light: #3f8c8a; /* variante plus claire */
+  --color-brand-soft: #c6eceb;  /* fonds doux, éléments sélectionnés */
+}
+
+/* Fond crème du site : les cartes blanches ressortent dessus */
+body {
+  background-color: #f9f4ed;
+}
+
+/* Police ronde et grasse des grands titres */
+@theme {
+  --font-display: "Outfit Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer components {
+  /* Grande carte blanche qui contient toute la page */
+  .page-card {
+    margin-block: 2rem 1rem;
+    border-radius: 2rem;
+    background-color: rgb(255 255 255 / 0.8);
+    padding: 2.5rem 1rem;
+  }
+  @media (width >= 48rem) {
+    .page-card { padding: 3.5rem 3.5rem; margin-block: 2.5rem 1rem; }
+  }
+
+  /* Titre de page : gros, gras, gris ardoise */
+  .page-title {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 2.75rem;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    color: #334155;
+  }
+  @media (width >= 48rem) {
+    .page-title { font-size: 4.25rem; }
+  }
+}
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+/* Effet "slide" au scroll (voir src/hooks/useScrollReveal.js) */
+[data-reveal] {
+  /* garde aussi les transitions de survol des cartes */
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out, translate 0.3s, box-shadow 0.3s, border-color 0.3s, color 0.3s;
+}
+[data-reveal="out"] {
+  opacity: 0;
+  transform: translateY(30px);
 }

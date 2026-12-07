@@ -1,0 +1,79 @@
+{
+    "candidat": "BOUSSOU Axel Didier",
+    "centre": "EPSI Arras",
+    "option": "SLAM",
+    "portfolio": "",
+    "sections": [
+        {
+            "titre": "Réalisations en cours de formation",
+            "lignes": [
+                {
+                    "intitule": "Installation d'une infrastructure système Web",
+                    "detail": "Projet en équipe de 3 : Active Directory, DNS, DHCP, serveur LAMP et WordPress, sécurisation (pare-feu, SSH, Fail2ban). Docs : présentation PDF, captures.",
+                    "periode": "",
+                    "competences": [
+                        "patrimoine",
+                        "projet",
+                        "service"
+                    ]
+                },
+                {
+                    "intitule": "Boîte Rick-idée (Workshop RickLab)",
+                    "detail": "Objet connecté Raspberry Pi avec reconnaissance vocale et IA. Docs : dossier du workshop, dépôt GitHub.",
+                    "periode": "14/09/26 au 18/09/26",
+                    "competences": [
+                        "projet",
+                        "service",
+                        "developpement-pro"
+                    ]
+                },
+                {
+                    "intitule": "Blog PHP avec Twig",
+                    "detail": "Blog avec comptes utilisateurs, commentaires et administration (PHP 8, MySQL, PDO). Docs : dépôt GitHub.",
+                    "periode": "",
+                    "competences": [
+                        "service",
+                        "developpement-pro"
+                    ]
+                },
+                {
+                    "intitule": "Projet boîte à livrables",
+                    "detail": "Application web PHP réalisée en cours.",
+                    "periode": "",
+                    "competences": [
+                        "projet",
+                        "service"
+                    ]
+                },
+                {
+                    "intitule": "Portfolio personnel",
+                    "detail": "Site React, Tailwind et Supabase avec espace d'administration. Docs : dépôt GitHub.",
+                    "periode": "",
+                    "competences": [
+                        "developpement-pro"
+                    ]
+                }
+            ]
+        },
+        {
+            "titre": "Réalisations en milieu professionnel en cours de première année",
+            "lignes": [
+                {
+                    "intitule": "Stage Fleteo : site Fleteo Ressources",
+                    "detail": "Conception et déploiement d'un site de ressources orienté SEO. Docs : rapport de stage, site en ligne, dépôt GitHub.",
+                    "periode": "21/04/26 au 26/05/26",
+                    "competences": [
+                        "presence",
+                        "projet",
+                        "service",
+                        "developpement-pro"
+                    ]
+                }
+            ]
+        },
+        {
+            "titre": "Réalisations en milieu professionnel en cours de seconde année",
+            "lignes": []
+        }
+    ]
+}

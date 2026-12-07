@@ -1,12 +1,34 @@
 <!doctype html>
-<html lang="en" data-theme="cupcake">
+<html lang="fr" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portefoolio</title>
+    <meta name="description" content="Portfolio BTS SIO SLAM d'Axel Boussou : projets, stages, compétences, certifications et veille technologique." />
+    <title>Axel Boussou | Portfolio BTS SIO</title>
+    <style>
+      /* Styles du loader écrits ici pour qu'il s'affiche avant le chargement du CSS */
+      #loader { position: fixed; inset: 0; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; background: #fff; font-family: ui-sans-serif, system-ui, sans-serif; transition: opacity .5s ease, visibility .5s ease; }
+      #loader.hidden { opacity: 0; visibility: hidden; }
+      .loader-logo { display: flex; flex-direction: column; align-items: center; }
+      .loader-name { font-size: 1.75rem; font-weight: 700; color: #0f172a; }
+      .loader-name span { color: #005453; }
+      .loader-sub { font-size: .75rem; color: #6b7280; font-family: ui-monospace, monospace; }
+      .loader-spinner { width: 60px; height: 60px; border: 5px solid rgb(0 84 83 / .2); border-top-color: #005453; border-radius: 50%; animation: loader-spin .8s linear infinite; }
+      .loader-text { color: #4b5563; margin: 0; }
+      @keyframes loader-spin { to { transform: rotate(360deg); } }
+    </style>
   </head>
   <body>
+    <!-- Écran de chargement (comme Fleteo Ressources) : masqué par src/main.jsx -->
+    <div id="loader" role="status" aria-live="polite">
+      <div class="loader-logo">
+        <span class="loader-name">Axel <span>Boussou</span></span>
+        <span class="loader-sub">Portfolio BTS SIO</span>
+      </div>
+      <div class="loader-spinner"></div>
+      <p class="loader-text">Chargement en cours...</p>
+    </div>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
